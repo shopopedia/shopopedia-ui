@@ -1,0 +1,46 @@
+<section class="product-list-shell">
+  <div class="product-list-header">
+    <div>
+      <h2>Featured products</h2>
+      <p>Search and add items to your cart.</p>
+    </div>
+    <div class="search-box">
+      <input
+        type="text"
+        [(ngModel)]="searchTerm"
+        placeholder="Search products..."
+        aria-label="Search products"
+        (keyup.enter)="searchProducts()"
+      />
+      <button type="button" (click)="searchProducts()">Search</button>
+    </div>
+  </div>
+
+  <div *ngIf="loading" class="status-message">Loading products...</div>
+  <div *ngIf="error" class="status-message status-error">{{ error }}</div>
+  <div *ngIf="cartMessage" class="status-message status-info">{{ cartMessage }}</div>
+
+  <div class="product-grid" *ngIf="!loading && products.length">
+    <article class="product-card" *ngFor="let product of products">
+      <div class="product-image">
+        <img [src]="product.imageUrl || 'https://via.placeholder.com/320x180?text=Shopopedia'" alt="{{ product.name }}" />
+      </div>
+      <div class="product-copy">
+        <h3>{{ product.name }}</h3>
+        <p>{{ product.description || 'No description available.' }}</p>
+      </div>
+      <div class="product-actions">
+        <span class="product-price">
+          {{ product.price | currency:'USD':'symbol' }}
+        </span>
+        <button type="button" (click)="addToCart(product)" [disabled]="addingToCart">
+          Add to cart
+        </button>
+      </div>
+    </article>
+  </div>
+
+  <div *ngIf="!loading && !products.length && !error" class="status-message">
+    No products found. Try a different search term.
+  </div>
+</section>

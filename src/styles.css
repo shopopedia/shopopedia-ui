@@ -1,0 +1,91 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Roboto, Arial, sans-serif;
+  background: #f5f7fb;
+  color: #202124;
+}
+
+button {
+  cursor: pointer;
+}
+
+.app-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 14px;
+}
+
+.app-nav a {
+  color: #dbeafe;
+  text-decoration: none;
+  border: 1px solid rgba(255, 255, 255, 0.35);
+  padding: 8px 14px;
+  border-radius: 999px;
+  transition: background 0.2s ease, color 0.2s ease;
+}
+
+.app-nav a:hover {
+  background: rgba(255, 255, 255, 0.12);
+  color: #ffffff;
+}
+
+.page-shell {
+  padding: 24px;
+  max-width: 1080px;
+  margin: 24px auto;
+  background: #ffffff;
+  border-radius: 20px;
+  box-shadow: 0 14px 56px rgba(15, 23, 42, 0.08);
+}
+
+.page-shell h2 {
+  margin-top: 0;
+}
+
+.page-shell form {
+  display: grid;
+  gap: 16px;
+  margin-top: 16px;
+}
+
+.page-shell label {
+  display: grid;
+  gap: 8px;
+  font-weight: 600;
+  color: #0f172a;
+}
+
+.page-shell input,
+.page-shell textarea {
+  width: 100%;
+  padding: 12px 14px;
+  border: 1px solid #cbd5e1;
+  border-radius: 12px;
+  background: #f8fafc;
+  font: inherit;
+}
+
+.page-shell textarea {
+  min-height: 100px;
+  resize: vertical;
+}
+
+.page-shell button {
+  width: fit-content;
+  background: #2563eb;
+  color: #fff;
+  border: none;
+  border-radius: 12px;
+  padding: 12px 20px;
+  font-weight: 700;
+}
+
+.page-shell button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}

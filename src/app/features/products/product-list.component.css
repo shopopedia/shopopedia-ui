@@ -1,0 +1,132 @@
+.product-list-shell {
+  padding: 24px;
+  max-width: 1180px;
+  margin: 0 auto;
+}
+
+.product-list-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 20px;
+  flex-wrap: wrap;
+}
+
+.product-list-header h2 {
+  margin: 0;
+  font-size: 1.75rem;
+}
+
+.search-box {
+  display: flex;
+  gap: 8px;
+}
+
+.search-box input {
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  padding: 10px 12px;
+  min-width: 260px;
+  width: 260px;
+}
+
+.search-box button {
+  background: #2563eb;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  padding: 10px 16px;
+  transition: background 0.2s ease;
+}
+
+.search-box button:hover {
+  background: #1d4ed8;
+}
+
+.status-message {
+  margin: 14px 0;
+  padding: 12px 16px;
+  border-radius: 10px;
+  background: #e2e8f0;
+}
+
+.status-error {
+  background: #fee2e2;
+  color: #991b1b;
+}
+
+.status-info {
+  background: #dbeafe;
+  color: #1e40af;
+}
+
+.product-grid {
+  display: grid;
+  gap: 18px;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+}
+
+.product-card {
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 18px;
+  box-shadow: 0 8px 24px rgba(15, 23, 42, 0.06);
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.product-image img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+
+.product-copy {
+  padding: 18px;
+  flex: 1;
+}
+
+.product-copy h3 {
+  margin: 0 0 10px;
+  font-size: 1.1rem;
+}
+
+.product-copy p {
+  margin: 0;
+  color: #475569;
+  line-height: 1.5;
+}
+
+.product-actions {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 18px;
+  border-top: 1px solid #e2e8f0;
+}
+
+.product-price {
+  font-size: 1.1rem;
+  font-weight: 700;
+}
+
+.product-actions button {
+  background: #10b981;
+  color: #fff;
+  border: none;
+  border-radius: 10px;
+  padding: 10px 16px;
+  transition: background 0.2s ease;
+}
+
+.product-actions button:hover:not(:disabled) {
+  background: #0f766e;
+}
+
+.product-actions button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}

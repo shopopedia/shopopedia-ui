@@ -1,0 +1,33 @@
+import { Routes } from '@angular/router';
+import { RegisterComponent } from './features/users/register.component';
+import { LoginComponent } from './features/users/login.component';
+import { ShopComponent } from './features/products/shop.component';
+import { SearchComponent } from './features/search/search.component';
+import { ProductAddComponent } from './features/products/product-add.component';
+import { ProductSingleComponent } from './features/products/product-single.component';
+import { CartComponent } from './features/cart/cart.component';
+import { OrderComponent } from './features/orders/order.component';
+import { CheckoutComponent } from './features/cart/checkout.component';
+import { WishlistComponent } from './features/cart/wishlist.component';
+import { HomeComponent } from './features/pages/home.component';
+import { AboutComponent } from './features/pages/about.component';
+import { BlogComponent } from './features/pages/blog.component';
+import { ContactComponent } from './features/pages/contact.component';
+
+export const appRoutes: Routes = [
+  { path: '', component: HomeComponent },
+  { path: 'login', component: LoginComponent },
+  { path: 'register', component: RegisterComponent },
+  { path: 'shop', component: ShopComponent },
+  { path: 'search', component: SearchComponent },
+  { path: 'product-add', component: ProductAddComponent },
+  { path: 'product/:id', component: ProductSingleComponent },
+  { path: 'cart', component: CartComponent },
+  { path: 'order', component: OrderComponent },
+  { path: 'checkout', component: CheckoutComponent },
+  { path: 'wishlist', component: WishlistComponent },
+  { path: 'about', component: AboutComponent },
+  { path: 'blog', component: BlogComponent },
+  { path: 'contact', component: ContactComponent },
+  { path: '**', redirectTo: 'shop' }
+];
